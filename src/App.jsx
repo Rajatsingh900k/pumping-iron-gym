@@ -7,7 +7,7 @@ function App() {
 
 
   return (
-    <div className="bg-[#1A1A1A] text-[#F5F5F5] font-['Roboto_Condensed']">
+    <div className="bg-[#1A1A1A] text-[#F5F5F5] font-['Roboto_Condensed'] scroll-smooth">
       <Header/>
       <main>
         <AnimatePresence mode="wait">

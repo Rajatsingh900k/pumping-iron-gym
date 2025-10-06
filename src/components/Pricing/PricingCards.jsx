@@ -6,6 +6,7 @@ import { itemVariants } from '../../../constants';
 
 const PricingCard = ({ plan, price, features, featured = false }) => (
     <motion.div
+        id='price'
         variants={itemVariants}
         className={`bg-[#2a2a2a] p-8 rounded-lg border-2 ${featured ? 'border-[#E50914] scale-105' : 'border-transparent'} flex flex-col`}
     >

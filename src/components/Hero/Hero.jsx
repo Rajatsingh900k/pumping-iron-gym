@@ -29,7 +29,7 @@ const Hero = () => (
                     Unleash Your Inner Beast
                 </motion.p>
                 <motion.div variants={itemVariants} className="mt-10">
-                    <a href="#" className="bg-transparent border-2 border-[#E50914] text-white font-bold uppercase py-4 px-10 rounded-sm hover:bg-[#E50914] transition-all duration-300 text-lg transform hover:scale-105">
+                    <a href="#price" className="bg-transparent border-2 border-[#E50914] text-white font-bold uppercase py-4 px-10 rounded-sm hover:bg-[#E50914] transition-all duration-300 text-lg transform hover:scale-105">
                         Start Transformation
                     </a>
                 </motion.div>
